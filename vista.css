@@ -1,0 +1,14 @@
+.container{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+.final-pagina {
+    text-align: center;
+    background-color: #c31c1c;
+    color: #fff;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
